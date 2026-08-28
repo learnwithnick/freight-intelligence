@@ -1,0 +1,5 @@
+class,dwt,summer_draft_m,tpc,loa_m,beam_m,speed_laden_kn,speed_ballast_kn,cons_laden_mt_day,cons_ballast_mt_day,geared,source
+Handysize,38200,10.538,49,180,29.8,14,14,26,24,yes,balticexchange.com dry services
+Supramax,63500,13.418,61.4,199.98,32.24,14,14,29,25,yes,balticexchange.com dry services
+Panamax,82500,14.43,70.5,229,32.25,13.5,14,33,31,no,balticexchange.com dry services
+Capesize,182000,18.2,123,292,45,14,14,52,44,no,balticexchange.com dry services
