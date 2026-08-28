@@ -6,3 +6,4 @@ node_modules/
 data/raw/*
 !data/raw/.gitkeep
 *.pkl
+!data/raw/bdi_*.csv
